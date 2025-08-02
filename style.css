@@ -1,0 +1,37 @@
+.di{
+  background-color: #2A5D5A;
+}
+
+.ji{
+   margin: auto;
+   padding-top: 26px;
+}
+
+.fi{
+    color: white;
+    width: 402px;
+    height: 90px;
+    text-align: center;
+    margin: auto;
+    background-color: #311313;
+}
+
+.ri{
+    background-color: black;
+    border: 10px solid red;
+    width: 700px;
+    height: 408px;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.li{
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    background-color: #1FE8B7;
+    height: 124px;
+    text-align: center;
+    padding-top: 50px;
+}
